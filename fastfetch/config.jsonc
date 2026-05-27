@@ -1,0 +1,60 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "debian_small",
+        "padding": {
+            "right": 3
+        }
+    },
+    "display": {
+        "separator": " ➔  ",
+        "color": "magenta"
+    },
+    "modules": [
+        {
+            "type": "title",
+            "key": "  USER",
+            "keyColor": "red"
+        },
+	{
+            "type": "os",
+            "key": "  OS",
+            "keyColor": "red"
+        },
+        {
+            "type": "host",
+            "key": "  HOST",
+            "keyColor": "yellow"
+        },
+        {
+            "type": "packages",
+            "key": "  PKGS",
+            "keyColor": "green"
+        },
+        {
+            "type": "wm",
+            "key": "  WM",
+            "keyColor": "blue"
+        },
+        {
+            "type": "terminal",
+            "key": "  TERM",
+            "keyColor": "magenta"
+        },
+        {
+            "type": "cpu",
+            "key": "  CPU",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "gpu",
+            "key": "  GPU",
+            "keyColor": "cyan"
+        },
+        {
+            "type": "memory",
+            "key": "  RAM",
+            "keyColor": "white"
+        }
+    ]
+}
